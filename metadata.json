@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Employee Attendance Clock",
+  "description": "A simple application for employees to clock in and out using their 6-digit ID. Attendance records are sent via WhatsApp.",
+  "requestFramePermissions": []
+}
